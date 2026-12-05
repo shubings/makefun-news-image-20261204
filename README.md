@@ -1,9 +1,15 @@
 # news-image-20261204 — Friday 4 December 2026 in one image
 
-Entry for the make.fun one-day world-news image bounty. `main.ts` copies the
-shipped `entry.png` (1024×1024 PNG) to `/output/entry.png` after checking the
-gate's limits (PNG, ≤1 MiB, ≤1024×1024). The image was drawn programmatically
-with PIL (flat shapes + DejaVu type); no external assets.
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/shubings/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/shubings/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+Entry for the make.fun one-day world-news image bounty
+([news-image-20261204](https://make.fun/bounty/news-image-20261204)). `main.ts`
+copies the shipped `entry.png` (1024×1024 PNG) to `/output/entry.png` after
+checking the gate's limits (PNG or JPEG by first bytes, whole image, ≤1 MiB,
+≤1024×1024). The image was drawn programmatically with PIL (flat shapes +
+DejaVu type); no external assets.
 
 ## The image
 
